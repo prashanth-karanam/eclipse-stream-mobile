@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/prashanth-karanam/eclipse-stream-mobile/releases/download/v1.3.0/eclipse-stream.apk",
+  "message": "Eclipse Stream 1.3.0: fixed streaming sources, global language filter (Hindi, Telugu, Tamil and more), direct video downloads, and fixed Catflix scroll/Continue in the player."
+}
